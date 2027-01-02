@@ -1,12 +1,17 @@
 # Review Package Template
 
-Review package template: original request, commitments, product, evidence.
+# Reviewers can't audit what you didn't package.
+
+**Original request, commitments, product, evidence — one package, zero guessing.**
+
+Most reviews fail before they start: the reviewer gets the product but not the original request, the claims but not the commitments, the conclusion but not the evidence. So they review the polish. This template packages the whole chain so the audit can actually bite.
+
+Every principle here was written after a real task went wrong in a
+working personal AI system, and kept only if it changed later
+decisions. Battle-tested, not brainstormed. Nothing theoretical,
+nothing decorative.
 
 [Đọc bản tiếng Việt](README.vi.md)
-
-## Why this exists
-
-This comes from a working personal AI system, not from theory: each principle here was written after a real task went wrong, then kept only if it changed later decisions. The Vietnamese original is kept alongside so nothing is lost in translation.
 
 ## What's inside
 
@@ -18,16 +23,15 @@ Full content: [docs/principles.md](docs/principles.md).
 
 ## How to use it
 
-Read the sheet before the task, not after. Pick the principles that match your task, apply their checkpoints while working, and note which ones actually changed a decision — those are the ones worth keeping in your own system.
+Load the sheet before the task, not after. Apply its checkpoints
+while working. Keep the principles that actually changed a decision —
+those are the ones worth building your own system on.
 
-## Status
-
-First public edition, content filled and translated from the Vietnamese original. Topics: templates, review, ai-evaluation.
+Package it like someone will check. Someone should.
 
 ## License
 
 MIT. See [LICENSE](LICENSE).
 
-## Acknowledgment
-
-These principles were distilled from published research and open-source projects, then rewritten and tested in a working personal AI system.
+*Battle-tested in a working personal AI system, where every
+principle was written after a real task went wrong.*
